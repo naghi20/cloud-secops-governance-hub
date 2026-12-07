@@ -83,6 +83,9 @@ resource "aws_s3_bucket_lifecycle_configuration" "access_logs_lifecycle" {
     id     = "cbb-7-year-retention"
     status = "Enabled"
     filter {}
+    abort_incomplete_multipart_upload {
+      days_after_initiation = 7
+    }
     transition {
       days          = 90
       storage_class = "GLACIER"
@@ -136,6 +139,9 @@ resource "aws_s3_bucket_lifecycle_configuration" "telemetry_lifecycle" {
     id     = "cbb-audit-retention"
     status = "Enabled"
     filter {}
+    abort_incomplete_multipart_upload {
+      days_after_initiation = 7
+    }
     transition {
       days          = 90
       storage_class = "GLACIER"
