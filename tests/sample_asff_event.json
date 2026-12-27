@@ -1,0 +1,1 @@
+{"source":"aws.securityhub","detail-type":"Security Hub Findings - Imported","detail":{"findings":[{"Id":"finding-1","RecordState":"ACTIVE","Workflow":{"Status":"NEW"},"Severity":{"Label":"CRITICAL"},"Resources":[{"Type":"AwsS3Bucket","Id":"arn:aws:s3:::example-public-bucket"}]}]}}
